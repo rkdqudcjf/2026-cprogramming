@@ -45,5 +45,6 @@ typedef struct {
 } Game;
 
 void InitGame(Game *g);               // 게임 처음 상태로 만들기
+void UpdateGame(Game *g, float dt);   // 한 프레임 동안의 게임 로직 처리
 
 #endif
